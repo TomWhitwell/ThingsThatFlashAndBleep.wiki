@@ -1,0 +1,14 @@
+##Contents 
+
+###Hardware & Equipment 
+- What's required for the course  
+- Putting together a Bleep-O-Matic kit 
+
+###Teaching    
+- Lesson Plans 
+- Powerpoint slides 
+- Handouts 
+- Next steps 
+
+
+
