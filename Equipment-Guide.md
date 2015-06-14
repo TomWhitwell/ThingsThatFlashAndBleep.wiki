@@ -1,5 +1,12 @@
 ##General equipment 
 
+Soldering equipment: 
+- Soldering station or soldering iron with holder 
+- Tip cleaner (brass shavings or damp sponge) 
+- Solder with flux 
+- Fume extraction fan (optional) 
+- Safety Goggles (optional) 
+- Mains extension cables 
 
 ##Per Child 
 These are consumables. When I ran the course, each child went home with a completed bleep-o-matic, a breadboard, and a handful of components that we used. I've included plenty of extras, as you'll lose or blow them as you go. 
