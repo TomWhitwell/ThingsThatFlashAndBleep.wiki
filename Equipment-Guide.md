@@ -28,7 +28,7 @@ When I ran the course, each child went home with a completed bleep-o-matic, a br
 ###For the Bleep-o-Matic 
 - 9v Battery as above
 - 9v Battery Holder: Mouser part 12BH611-GR, Bitsbox BAT008. Ensure the Postive pin is on the right, as you look down from above. 
-- 2 x Alpha Vertical 100k Linear 9mm pots with bushing http://www.thonk.co.uk/shop/alpha-9mm-pots/
+- 2 x Alpha Vertical 100k Linear 9mm pots with bushing http://www.thonk.co.uk/shop/alpha-9mm-pots/ or Bitsbox. 
 - 2 x Nuts for the alpha pots 
 - 2 x 100n Ceramic Disc Capacitors 104: Bitsbox CC100N 
 - 2 x 1k standard 1/4watt resistors 
