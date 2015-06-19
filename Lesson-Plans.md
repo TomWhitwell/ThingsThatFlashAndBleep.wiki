@@ -24,4 +24,20 @@ I ran the enrichment course over 4 weeks, 90 minutes in each class. I had 10 chi
 ##Week 2 
 
 - Welcome: Ask the children if they've been thinking about the course, or electronic music, or electronics, in the last week. Discuss! 
-- Experiment 7: Light Trumpet! Hand out two more tactile switches, 2 more resistors (they'll probably be onto spares already after twisting them together in experiment 4) 
+- Experiment 7: Light Trumpet! 
+- Explain how the 4 pin RGB LED works - that the long pin goes to ground/black/minus. Hand out 
+    - 2 more tactile switches
+    - 2 more resistors (they'll probably be onto spares already after twisting them together in experiment 4) 
+    - One RGB LED. Explain these are a bit more expensive than the red ones, and they should be more careful now
+    - A ping-pong ball with a little hole cut in the bottom - to diffuse the light. 
+    - This is a significantly more complicated circuit, encourage people to take it slow, start with one button then build the rest. There is a real sense of achievement when they get it going. 
+    - Give children the time to fiddle about, experiment, and run disco-flashing games. 
+- Experiment 8: Light fader 
+    - Explain how potentiometers work. In this context, it's particularly important to explain not to connect +/- power to pins 1 and 2 (or 2 and 3) because they'll get smoke and melted pots. 
+    - Hand out 1 pot each and build the circuit in the Powerpoint.
+- Experiment 9: Light mixer 
+    - Hand out two more pots, ensure everyone has a RGB LED and 3 resistors. 
+    - This is another fiddly build, but very rewarding once it works. 
+
+##
+
